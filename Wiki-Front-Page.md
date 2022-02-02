@@ -2,6 +2,7 @@ Welcome to the ScumPack-X wiki. Most recent update:
 
 1.0.0.4
 Added:
+
 Hardcore Revival
 Iron Furnaces
 Regrowth
@@ -12,6 +13,7 @@ Egglaying-Woolmilksow
 Nullscape Datapack
 
 Removed:
+
 PickleTweaks
 WitherUtils Base
 WitherUtils EXP
